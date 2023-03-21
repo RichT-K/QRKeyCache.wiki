@@ -1,3 +1,4 @@
+<base target="_blank">
 Welcome to the QRKeyCache wiki!
 
 By now most everyone has heard of [Geocaching](https://en.wikipedia.org/wiki/Geocaching), the outdoor activity to locate hidden or not so easy to find, caches containing trinkets to swap in and out and a log to record a participants interaction. Since GeoCaching started in 2000 many other geo-location based websites and games have been developed so that there have been billion or more games created with millions currently active. The games have many drawbacks, a big one is that when the game terminates the cache becomes the trash or worthless. Using a game like for promotional purposes immediately loses its value for event based promotions. To solve this, virtual games like [Munzee](https://munzee.zendesk.com/hc/en-us) take the user to a "hopper" page allowing them to reuse the same code for transitioning promotions.
